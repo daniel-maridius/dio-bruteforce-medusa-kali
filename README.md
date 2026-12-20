@@ -24,3 +24,14 @@ Ambiente 100% controlado e isolado para fins educacionais. Nenhuma ação foi ex
 - Substituir FTP por SFTP e restringir portas administrativas.
 - Aplicar MFA, *rate limiting* e bloqueio de conta.
 - Alertar falhas repetidas de autenticação nos logs.
+
+cat << 'EOF' >> docs/analise-protocolos.md
+
+## Nota sobre o Ambiente de Execução
+As simulações práticas utilizando **Kali Linux**, **Medusa** e **Metasploitable 2** via VirtualBox não foram executadas devido à limitação de hardware (computador sem recursos suficientes para rodar duas máquinas virtuais simultaneamente).
+
+Como alternativa prática e transparente, este repositório entrega:
+- A análise técnica dos vetores de ataque e mitigações (`docs/analise-protocolos.md`);
+- Regra de detecção/prevenção para **Fail2ban** (`defense/fail2ban-ftp.conf`);
+- Simulador offline de detecção de força bruta baseado em logs (`scripts/detect-bruteforce.sh` + `logs/sample-auth.log`).
+EOF
