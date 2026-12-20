@@ -1,0 +1,5 @@
+Dec 19 21:00:01 lab vsftpd: FAIL LOGIN: Client "192.168.56.10" user "admin"
+Dec 19 21:00:02 lab vsftpd: FAIL LOGIN: Client "192.168.56.10" user "msfadmin"
+Dec 19 21:00:03 lab vsftpd: FAIL LOGIN: Client "192.168.56.10" user "user"
+Dec 19 21:00:04 lab vsftpd: FAIL LOGIN: Client "192.168.56.10" user "root"
+Dec 19 21:00:10 lab vsftpd: FAIL LOGIN: Client "192.168.56.20" user "admin"
